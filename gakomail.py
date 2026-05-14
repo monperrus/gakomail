@@ -56,7 +56,6 @@ def load_env_defaults():
 
 load_env_defaults()
 
-print(f"Using SMTP_SERVER={SMTP_SERVER}, SMTP_USER={SMTP_USER}, DEFAULT_RECIPIENT={DEFAULT_RECIPIENT}")
 
 class EmailArgs:
     def __init__(self):
